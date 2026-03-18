@@ -1,0 +1,19 @@
+{
+    "name": "harly47/willys-media-playerv2",
+    "version": "1.0.0-beta",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Harly",
+            "email": "a@b.com",
+            "homepage": "https://github.com/ciaobelo47",
+            "role": "Main Developer"
+        }
+    ],
+
+    "require": {
+        "php": ">=8.2",
+        "kiwilan/php-audio": "@stable",
+        "norkunas/youtube-dl-php": "@stable"
+    }
+}

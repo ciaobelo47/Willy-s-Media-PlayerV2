@@ -1,0 +1,12 @@
+# Folders
+.tmp/
+vendor/
+.vscode/
+
+# File Patterns
+*.lock
+*.phar
+*.bak
+
+# Single Files
+screen.png
